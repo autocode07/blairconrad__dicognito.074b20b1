@@ -1,0 +1,13 @@
+/.tox/
+/.vscode/
+
+/build/
+/dist/
+/src/dicognito.egg-info/
+/smoketest/*.dcm
+/smoketest/*.txt
+/tests/data
+
+.pytest_cache/
+
+*.pyc
